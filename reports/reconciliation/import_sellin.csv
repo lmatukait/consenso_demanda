@@ -1,0 +1,85 @@
+﻿fonte_original,novo_arquivo,chave_comparacao,valor_original,valor_importado,diferenca,diferenca_percentual,status
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=1;campo=quantidade,2885025.0000,2884989.0000,-36.0000,-0.00001247822809161099123924402735,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=1;campo=valor_rs,35478620.1900,35478053.5600,-566.6300,-0.00001597102697245566133162519701,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=10;campo=quantidade,3231502.0000,3231501.0000,-1.0000,-3.094536224950502893081916706E-7,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=10;campo=valor_rs,47887474.8100,47887412.9300,-61.8800,-0.000001292195929008936606319250602,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=11;campo=quantidade,2509104.0000,2509104.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=11;campo=valor_rs,36676748.3200,36676748.3200,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=12;campo=quantidade,2091268.0000,2091266.0000,-2.0000,-9.563575782730859937607231593E-7,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=12;campo=valor_rs,31325427.0000,31325397.9900,-29.0100,-9.260847425958471372154001285E-7,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=2;campo=quantidade,3657500.0000,3657492.0000,-8.0000,-0.000002187286397812713602187286398,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=2;campo=valor_rs,42654101.3300,42654015.1100,-86.2200,-0.000002021376545550584689812289148,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=3;campo=quantidade,4695714.0000,4695469.0000,-245.0000,-0.00005217523895194639196509838546,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=3;campo=valor_rs,53968452.8400,53965970.5200,-2482.3200,-0.00004599575991847165948883999914,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=4;campo=quantidade,3569768.0000,3569768.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=4;campo=valor_rs,38582483.7900,38582483.7900,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=5;campo=quantidade,3365610.0000,3365610.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=5;campo=valor_rs,40127086.7200,40127086.7200,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=6;campo=quantidade,3018382.0000,3018382.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=6;campo=valor_rs,39488694.5700,39488694.5700,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=7;campo=quantidade,2938294.0000,2938294.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=7;campo=valor_rs,41338441.6700,41338441.6700,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=8;campo=quantidade,3309524.0000,3309474.0000,-50.0000,-0.00001510791279954458707657052797,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=8;campo=valor_rs,52556894.7700,52556647.4100,-247.3600,-0.000004706518546852877548724326964,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=9;campo=quantidade,2837256.0000,2837246.0000,-10.0000,-0.000003524532153601930879695029282,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2025;mes=9;campo=valor_rs,42222055.9800,42220609.6600,-1446.3200,-0.00003425508224149723179823229442,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=1;campo=quantidade,2728441.0000,2728441.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=1;campo=valor_rs,37559004.8300,37559004.8300,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=2;campo=quantidade,3673442.0000,3673442.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=2;campo=valor_rs,50932468.4700,50932468.4700,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=3;campo=quantidade,5941982.0000,5941982.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=3;campo=valor_rs,70818812.1100,70818812.1100,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=4;campo=quantidade,2432088.0000,2432088.0000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=4;campo=valor_rs,33775126.7000,33775126.7000,0.0000,0,OK
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=5;campo=quantidade,,3041160.0000,,,Ausente
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=5;campo=valor_rs,,46489715.4900,,,Ausente
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=6;campo=quantidade,,401051.0000,,,Ausente
+SellIn R$|Qtde,sellin_25_26.xlsx,ano=2026;mes=6;campo=valor_rs,,7823919.5100,,,Ausente
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=1;campo=quantidade,2858053.0000,2858003.0000,-50.0000,-0.00001749442715023129382135320794,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=1;campo=valor_rs,32486949.3400,32486335.8200,-613.5200,-0.00001888512194786461904212764103,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=10;campo=quantidade,2877232.0000,2877232.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=10;campo=valor_rs,42397167.1800,42397167.1800,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=11;campo=quantidade,4230838.0000,4230832.0000,-6.0000,-0.000001418158766655683814884899871,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=11;campo=valor_rs,57240133.7500,57239984.9200,-148.8300,-0.000002600098746275204152540960825,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=12;campo=quantidade,2404898.0000,2404730.0000,-168.0000,-0.00006985743262292205324300656410,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=12;campo=valor_rs,34499456.4600,34497816.9400,-1639.5200,-0.00004752306755617795608597828906,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=2;campo=quantidade,3345259.0000,3345254.0000,-5.0000,-0.000001494652581459313015823289019,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=2;campo=valor_rs,36281747.9000,36281647.4500,-100.4500,-0.000002768609722906982659454507703,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=3;campo=quantidade,6627413.0000,6627413.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=3;campo=valor_rs,63322500.8700,63322500.8700,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=4;campo=quantidade,3089169.0000,3089169.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=4;campo=valor_rs,34759337.0000,34759337.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=5;campo=quantidade,4340493.0000,4340388.0000,-105.0000,-0.00002419080044594012707773057116,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=5;campo=valor_rs,47062172.8100,47060690.0300,-1482.7800,-0.00003150683258901577264426351079,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=6;campo=quantidade,4503247.0000,4503226.0000,-21.0000,-0.000004663301835320158987503905515,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=6;campo=valor_rs,44469027.7700,44468717.6200,-310.1500,-0.000006974517221382463338707708383,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=7;campo=quantidade,3558072.0000,3558072.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=7;campo=valor_rs,46042641.1700,46042641.1700,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=8;campo=quantidade,4070507.0000,4070400.0000,-107.0000,-0.00002628665176107054968828207395,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=8;campo=valor_rs,54951756.4900,54950761.2700,-995.2200,-0.00001811079506041099797427057641,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=9;campo=quantidade,3900362.0000,3900223.0000,-139.0000,-0.00003563771772979020921647785513,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2023;mes=9;campo=valor_rs,55299379.4900,55297103.5200,-2275.9700,-0.00004115724301050380556449169661,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=1;campo=quantidade,2076751.0000,2076739.0000,-12.0000,-0.000005778256517030688801883326407,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=1;campo=valor_rs,29567551.8700,29567134.5900,-417.2800,-0.00001411276800442119254832983912,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=10;campo=quantidade,2312490.0000,2312490.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=10;campo=valor_rs,35419707.8400,35419707.8400,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=11;campo=quantidade,2202682.0000,2202665.0000,-17.0000,-0.000007717863949494298314509311830,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=11;campo=valor_rs,34741547.9700,34740870.4300,-677.5400,-0.00001950229738136794944891455278,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=12;campo=quantidade,1943307.0000,1942661.0000,-646.0000,-0.0003324230294029713267126604288,Divergente
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=12;campo=valor_rs,27988005.3300,27977391.2800,-10614.0500,-0.0003792356716690678149159835107,Divergente
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=2;campo=quantidade,3542460.0000,3542460.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=2;campo=valor_rs,43594276.4700,43594276.4700,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=3;campo=quantidade,5385711.0000,5385633.0000,-78.0000,-0.00001448276745633027839778257690,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=3;campo=valor_rs,57328404.8400,57327181.5500,-1223.2900,-0.00002133828777225052822523292801,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=4;campo=quantidade,2996927.0000,2996927.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=4;campo=valor_rs,37840418.8500,37840418.8500,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=5;campo=quantidade,2320571.0000,2320571.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=5;campo=valor_rs,30004638.4900,30004638.4900,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=6;campo=quantidade,2330366.0000,2330360.0000,-6.0000,-0.000002574702857834348767532653669,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=6;campo=valor_rs,30564325.2500,30564287.8700,-37.3800,-0.000001222994445133383077056477797,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=7;campo=quantidade,2318025.0000,2318025.0000,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=7;campo=valor_rs,30367743.3300,30367743.3300,0.0000,0,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=8;campo=quantidade,1952957.0000,1952947.0000,-10.0000,-0.000005120440439804870255719916004,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=8;campo=valor_rs,34175863.0700,34175725.1700,-137.9000,-0.000004035011485080836028759287746,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=9;campo=quantidade,2288712.0000,2288635.0000,-77.0000,-0.00003364337671144294258080527388,OK
+SellIn R$|Qtde 23|24,sellin_23_24.xlsx,ano=2024;mes=9;campo=valor_rs,36064811.7800,36063212.3500,-1599.4300,-0.00004434876881534081307217070412,OK

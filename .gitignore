@@ -19,4 +19,4 @@ apps/web/npm-debug.log*
 
 *.log
 *.tmp
-~$*.xlsx
+*.xlsx

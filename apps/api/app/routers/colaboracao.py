@@ -26,12 +26,15 @@ router = APIRouter(tags=["colaboracao"])
 
 
 @router.get("/colaboracao/ciclos", response_model=list[ColaboracaoCicloRead])
-def listar_ciclos(db: Session = Depends(get_db)):
+def listar_ciclos(db: Session = Depends(get_db, scope="function")):
     return service.listar_ciclos(db)
 
 
 @router.get("/colaboracao/ciclos/atual", response_model=ColaboracaoCicloRead | None)
-def ciclo_atual(ano: int | None = Query(default=None), db: Session = Depends(get_db)):
+def ciclo_atual(
+    ano: int | None = Query(default=None),
+    db: Session = Depends(get_db, scope="function"),
+):
     return service.obter_ciclo_aberto(db, ano)
 
 
@@ -40,7 +43,10 @@ def ciclo_atual(ano: int | None = Query(default=None), db: Session = Depends(get
     response_model=ColaboracaoCicloRead,
     status_code=status.HTTP_201_CREATED,
 )
-def criar_ciclo(payload: ColaboracaoCicloCreate, db: Session = Depends(get_db)):
+def criar_ciclo(
+    payload: ColaboracaoCicloCreate,
+    db: Session = Depends(get_db, scope="function"),
+):
     return _handle_write(lambda: service.criar_ciclo(db, payload))
 
 
@@ -48,23 +54,23 @@ def criar_ciclo(payload: ColaboracaoCicloCreate, db: Session = Depends(get_db)):
 def atualizar_ciclo(
     ciclo_id: UUID,
     payload: ColaboracaoCicloUpdate,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_write(lambda: service.atualizar_ciclo(db, ciclo_id, payload))
 
 
 @router.post("/colaboracao/ciclos/{ciclo_id}/abrir", response_model=ColaboracaoCicloRead)
-def abrir_ciclo(ciclo_id: UUID, db: Session = Depends(get_db)):
+def abrir_ciclo(ciclo_id: UUID, db: Session = Depends(get_db, scope="function")):
     return _handle_write(lambda: service.abrir_ciclo(db, ciclo_id))
 
 
 @router.post("/colaboracao/ciclos/{ciclo_id}/fechar", response_model=ColaboracaoCicloRead)
-def fechar_ciclo(ciclo_id: UUID, db: Session = Depends(get_db)):
+def fechar_ciclo(ciclo_id: UUID, db: Session = Depends(get_db, scope="function")):
     return _handle_write(lambda: service.fechar_ciclo(db, ciclo_id))
 
 
 @router.post("/colaboracao/ciclos/{ciclo_id}/congelar", response_model=ColaboracaoCicloRead)
-def congelar_ciclo(ciclo_id: UUID, db: Session = Depends(get_db)):
+def congelar_ciclo(ciclo_id: UUID, db: Session = Depends(get_db, scope="function")):
     return _handle_write(lambda: service.congelar_ciclo(db, ciclo_id))
 
 
@@ -72,7 +78,10 @@ def congelar_ciclo(ciclo_id: UUID, db: Session = Depends(get_db)):
     "/colaboracao/ciclos/{ciclo_id}/skus",
     response_model=list[ColaboracaoSkuLiberadoRead],
 )
-def listar_skus_liberados(ciclo_id: UUID, db: Session = Depends(get_db)):
+def listar_skus_liberados(
+    ciclo_id: UUID,
+    db: Session = Depends(get_db, scope="function"),
+):
     return _handle_read(lambda: service.listar_skus_liberados(db, ciclo_id))
 
 
@@ -83,7 +92,7 @@ def listar_skus_liberados(ciclo_id: UUID, db: Session = Depends(get_db)):
 def salvar_skus_liberados(
     ciclo_id: UUID,
     payload: ColaboracaoSkuLiberadoUpdate,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_write(lambda: service.substituir_skus_liberados(db, ciclo_id, payload))
 
@@ -107,7 +116,7 @@ def grid_divisional(
     search: str | None = Query(default=None),
     page: int = Query(default=1, ge=1),
     page_size: int = Query(default=25, ge=1, le=100),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_read(
         lambda: service.montar_grade_divisional(
@@ -137,7 +146,7 @@ def grid_divisional(
 def salvar_celulas(
     cenario_id: UUID,
     payload: CollaborationCellsPatch,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_write(lambda: service.salvar_celulas(db, cenario_id, payload))
 
@@ -149,7 +158,7 @@ def salvar_celulas(
 def salvar_linha(
     cenario_id: UUID,
     payload: CollaborationLinePatch,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_write(lambda: service.salvar_linha(db, cenario_id, payload))
 
@@ -161,7 +170,7 @@ def salvar_linha(
 def simular(
     cenario_id: UUID,
     payload: CollaborationSimulateRequest,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_read(lambda: service.simular_impacto(db, cenario_id, payload))
 
@@ -173,7 +182,7 @@ def simular(
 def recalcular(
     cenario_id: UUID,
     ciclo_id: UUID,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_write(lambda: service.recalcular_escopo_colaboracao(db, cenario_id, ciclo_id))
 
@@ -189,7 +198,7 @@ def historico_celula(
     codigo_sku: str,
     ano: int,
     mes: int = Query(ge=1, le=12),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     return _handle_read(
         lambda: service.listar_historico_celula(

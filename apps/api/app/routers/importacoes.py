@@ -17,7 +17,7 @@ router = APIRouter(prefix="/importacoes", tags=["importacoes"])
 def importar_bases(
     background_tasks: BackgroundTasks,
     usuario: str | None = None,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     folder = Path(get_settings().bases_dir)
     try:
@@ -40,7 +40,7 @@ def importar_excel(
     file: UploadFile = File(...),
     usuario: str | None = None,
     cenario_id: UUID | None = None,
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     if not file.filename or not file.filename.lower().endswith(".xlsx"):
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Arquivo deve ser .xlsx")
@@ -72,7 +72,10 @@ def importar_excel(
 
 
 @router.get("/{importacao_id}/status", response_model=ImportacaoArquivoRead)
-def status_importacao(importacao_id: UUID, db: Session = Depends(get_db)):
+def status_importacao(
+    importacao_id: UUID,
+    db: Session = Depends(get_db, scope="function"),
+):
     try:
         return importacoes.obter_importacao(db, importacao_id)
     except importacoes.ImportacaoNotFoundError as exc:
@@ -83,7 +86,7 @@ def status_importacao(importacao_id: UUID, db: Session = Depends(get_db)):
 def erros_importacao(
     importacao_id: UUID,
     limit: int = Query(default=1000, ge=1, le=10000),
-    db: Session = Depends(get_db),
+    db: Session = Depends(get_db, scope="function"),
 ):
     try:
         return importacoes.listar_erros(db, importacao_id, limit=limit)
